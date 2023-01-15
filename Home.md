@@ -5,4 +5,3 @@
     - [FTP(s)](https://github.com/satiromarra/vscode-sftp/wiki/FTP(s)-only-Configuration)
 3. [Commands](https://github.com/satiromarra/vscode-sftp/wiki/Commands)
 4. [FAQ](https://github.com/satiromarra/vscode-sftp/wiki/FAQ)
-
