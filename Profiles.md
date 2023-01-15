@@ -1,10 +1,4 @@
-## name
-*string* (optional): A string to identify your profile. Overwrites configuration *name*.
-
-## context
-*string* (optional): A path relative to the workspace root folder.
-Use this when you want to map a subfolder to the `remotePath`.
-Overwrites configuration *context*.
+All "Configuration" options can be used here, overwriting the initial configuration.
 
 ### Profiles
 
@@ -23,13 +17,13 @@ Overwrites configuration *context*.
       "name" : "My Dev Server",
       "host": "dev-host",
       "remotePath": "/dev",
-      "context": "dev-path",
+      "context": "local-dev-path",
       "uploadOnSave": true
     },
     "prod": {
       "name" : "My Prod Server",
       "host": "prod-host",
-      "context": "dev-path",
+      "context": "local-dev-path",
       "remotePath": "/prod"
     }
   },
@@ -52,14 +46,14 @@ Overwrites configuration *context*.
     "profiles": {
       "dev1": {
         "name": "Server Dev 1",
-        "context": "dev-v1",
+        "context": "local-dev-v1",
         "host": "dev-host",
         "remotePath": "/dev",
         "uploadOnSave": true
       },
       "prod1": {
         "name": "Server Prod 1",
-        "context": "prod-v1",
+        "context": "local-prod-v1",
         "host": "prod-host",
         "remotePath": "/prod"
       }
@@ -76,14 +70,14 @@ Overwrites configuration *context*.
     "profiles": {
       "dev2": {
         "name": "Server Dev 2",
-        "context": "dev-v2",
+        "context": "local-dev-v2",
         "host": "dev-host",
         "remotePath": "/dev",
         "uploadOnSave": true
       },
       "prod2": {
         "name": "Server Prod 2",
-        "context": "prod-v2",
+        "context": "plocal-rod-v2",
         "host": "prod-host",
         "remotePath": "/prod"
       }
