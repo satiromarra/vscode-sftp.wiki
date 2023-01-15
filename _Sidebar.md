@@ -1,6 +1,7 @@
 1. [Setting](https://github.com/satiromarra/vscode-sftp/wiki/Setting)
 2. [Configuration](https://github.com/satiromarra/vscode-sftp/wiki/Configuration)
     - [Common](https://github.com/satiromarra/vscode-sftp/wiki/Common-Configuration)
+    - [Profiles](https://github.com/satiromarra/vscode-sftp/wiki/Profiles)
     - [SFTP only](https://github.com/satiromarra/vscode-sftp/wiki/SFTP-only-Configuration)
     - [FTP(s) only](https://github.com/satiromarra/vscode-sftp/wiki/FTP(s)-only-Configuration)
 3. [Commands](https://github.com/satiromarra/vscode-sftp/wiki/Commands)
