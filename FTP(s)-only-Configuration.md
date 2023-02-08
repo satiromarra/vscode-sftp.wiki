@@ -4,6 +4,12 @@ Set to `control` for control encryption only, or `implicit` for implicitly encry
 
 **default**: false
 
+## charset
+*enum*: ["binary", "ascii"]
+Sets the transfer data type. Defaults is binary.
+
+**default**: binary
+
 ## secureOptions
 Additional options to be passed to `tls.connect()`.
 See [TLS connect options callback](https://nodejs.org/api/tls.html#tls_tls_connect_options_callback).
